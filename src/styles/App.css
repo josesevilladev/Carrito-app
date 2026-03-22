@@ -1,0 +1,226 @@
+/* Base styles for online store */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  background-color: #fff;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 2em;
+}
+
+.filters {
+  margin: 10px 0;
+}
+
+.filters p {
+  margin: 5px 0;
+  font-weight: bold;
+}
+
+.filters input {
+  width: 200px;
+}
+
+/* Product grid */
+ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 380px;
+}
+
+li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+img {
+  height: 150px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+li h3 {
+  margin: 10px 0;
+  font-weight: bold;
+  color: #2c3e50;
+  font-size: 18px;
+}
+
+li p {
+  margin: 5px 0;
+  color: #7f8c8d;
+  font-size: 16px;
+}
+
+li button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  margin-top: auto;
+}
+
+li button:hover {
+  background-color: #2980b9;
+}
+
+/* Cart button */
+.pulsadorCarrito {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease;
+}
+
+.pulsadorCarrito:hover {
+  background-color: #c0392b;
+}
+
+/* Cart sidebar */
+.carrito {
+  position: fixed;
+  top: 0;
+  left: -350px;
+  width: 350px;
+  height: 100vh;
+  background-color: #fff;
+  border-right: 1px solid #e0e0e0;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+  transition: left 0.3s ease;
+  z-index: 999;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.carrito.open {
+  left: 0;
+}
+
+.closeCarrito {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.carrito h2 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.carrito button {
+  background-color: #95a5a6;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.carrito button:hover {
+  background-color: #7f8c8d;
+}
+
+.carrito ul {
+  display: block;
+  padding: 0;
+}
+
+.carrito li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+.carrito img {
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+}
+
+.carrito h3 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.carrito h4 {
+  margin: 0;
+  font-size: 12px;
+  color: #7f8c8d;
+}
+
+.carrito h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+.closeCarrito {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #333;
+}
